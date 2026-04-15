@@ -1,0 +1,101 @@
+product_id,name,category,price,description,tags,stock,rating
+P001,Acetate Eyeglass Model-1,Eyeglasses,98.08,Premium acetate eyeglasses with flexible and lightweight features.,acetate flexible lightweight eyeglasses,165,3.6
+P002,Wood Reading Glass Model-2,Reading Glasses,269.68,Premium wood reading glasses with polarized and anti-glare features.,wood polarized anti-glare reading glasses,93,4.1
+P003,Stainless Steel Sports Glass Model-3,Sports Glasses,105.23,Premium stainless steel sports glasses with polarized and UV400 features.,stainless steel polarized UV400 sports glasses,115,4.0
+P004,Tr90 Eyeglass Model-4,Eyeglasses,217.68,Premium TR90 eyeglasses with flexible and polarized features.,TR90 flexible polarized eyeglasses,101,4.4
+P005,Titanium Eyeglass Model-5,Eyeglasses,284.28,Premium titanium eyeglasses with anti-glare and polarized features.,titanium anti-glare polarized eyeglasses,89,4.5
+P006,Acetate Sports Glass Model-6,Sports Glasses,243.89,Premium acetate sports glasses with flexible and anti-glare features.,acetate flexible anti-glare sports glasses,110,4.2
+P007,Tr90 Kids Glass Model-7,Kids Glasses,165.86,Premium TR90 kids glasses with anti-glare and blue-light blocking features.,TR90 anti-glare blue-light blocking kids glasses,29,3.8
+P008,Stainless Steel Sports Glass Model-8,Sports Glasses,183.27,Premium stainless steel sports glasses with lightweight and flexible features.,stainless steel lightweight flexible sports glasses,124,3.9
+P009,Acetate Sunglass Model-9,Sunglasses,136.93,Premium acetate sunglasses with blue-light blocking and flexible features.,acetate blue-light blocking flexible sunglasses,74,4.6
+P010,Acetate Eyeglass Model-10,Eyeglasses,76.73,Premium acetate eyeglasses with flexible and UV400 features.,acetate flexible UV400 eyeglasses,101,3.8
+P011,Acetate Kids Glass Model-11,Kids Glasses,116.05,Premium acetate kids glasses with blue-light blocking and polarized features.,acetate blue-light blocking polarized kids glasses,34,4.9
+P012,Wood Sunglass Model-12,Sunglasses,54.47,Premium wood sunglasses with flexible and anti-glare features.,wood flexible anti-glare sunglasses,107,3.7
+P013,Stainless Steel Reading Glass Model-13,Reading Glasses,194.05,Premium stainless steel reading glasses with polarized and blue-light blocking features.,stainless steel polarized blue-light blocking reading glasses,121,3.7
+P014,Stainless Steel Eyeglass Model-14,Eyeglasses,141.57,Premium stainless steel eyeglasses with lightweight and anti-glare features.,stainless steel lightweight anti-glare eyeglasses,160,3.9
+P015,Acetate Sports Glass Model-15,Sports Glasses,297.11,Premium acetate sports glasses with blue-light blocking and lightweight features.,acetate blue-light blocking lightweight sports glasses,198,4.8
+P016,Wood Sports Glass Model-16,Sports Glasses,252.81,Premium wood sports glasses with UV400 and anti-glare features.,wood UV400 anti-glare sports glasses,112,4.5
+P017,Acetate Eyeglass Model-17,Eyeglasses,108.77,Premium acetate eyeglasses with blue-light blocking and polarized features.,acetate blue-light blocking polarized eyeglasses,97,4.2
+P018,Acetate Sunglass Model-18,Sunglasses,109.16,Premium acetate sunglasses with flexible and blue-light blocking features.,acetate flexible blue-light blocking sunglasses,186,5.0
+P019,Acetate Sports Glass Model-19,Sports Glasses,47.69,Premium acetate sports glasses with lightweight and anti-glare features.,acetate lightweight anti-glare sports glasses,46,4.8
+P020,Acetate Sports Glass Model-20,Sports Glasses,33.24,Premium acetate sports glasses with blue-light blocking and anti-glare features.,acetate blue-light blocking anti-glare sports glasses,176,4.9
+P021,Wood Kids Glass Model-21,Kids Glasses,138.58,Premium wood kids glasses with blue-light blocking and polarized features.,wood blue-light blocking polarized kids glasses,113,3.8
+P022,Wood Eyeglass Model-22,Eyeglasses,118.2,Premium wood eyeglasses with UV400 and anti-glare features.,wood UV400 anti-glare eyeglasses,110,4.0
+P023,Wood Sports Glass Model-23,Sports Glasses,155.8,Premium wood sports glasses with polarized and flexible features.,wood polarized flexible sports glasses,124,4.7
+P024,Wood Eyeglass Model-24,Eyeglasses,270.03,Premium wood eyeglasses with flexible and polarized features.,wood flexible polarized eyeglasses,112,4.7
+P025,Wood Sports Glass Model-25,Sports Glasses,74.64,Premium wood sports glasses with anti-glare and blue-light blocking features.,wood anti-glare blue-light blocking sports glasses,81,3.9
+P026,Wood Kids Glass Model-26,Kids Glasses,244.98,Premium wood kids glasses with blue-light blocking and polarized features.,wood blue-light blocking polarized kids glasses,170,4.8
+P027,Tr90 Sunglass Model-27,Sunglasses,282.1,Premium TR90 sunglasses with flexible and polarized features.,TR90 flexible polarized sunglasses,144,4.5
+P028,Stainless Steel Kids Glass Model-28,Kids Glasses,97.39,Premium stainless steel kids glasses with blue-light blocking and flexible features.,stainless steel blue-light blocking flexible kids glasses,32,3.7
+P029,Acetate Sunglass Model-29,Sunglasses,139.53,Premium acetate sunglasses with blue-light blocking and lightweight features.,acetate blue-light blocking lightweight sunglasses,155,4.6
+P030,Acetate Sunglass Model-30,Sunglasses,139.54,Premium acetate sunglasses with flexible and anti-glare features.,acetate flexible anti-glare sunglasses,93,4.5
+P031,Titanium Kids Glass Model-31,Kids Glasses,201.48,Premium titanium kids glasses with polarized and UV400 features.,titanium polarized UV400 kids glasses,56,4.3
+P032,Tr90 Reading Glass Model-32,Reading Glasses,51.91,Premium TR90 reading glasses with blue-light blocking and anti-glare features.,TR90 blue-light blocking anti-glare reading glasses,66,3.5
+P033,Acetate Eyeglass Model-33,Eyeglasses,101.35,Premium acetate eyeglasses with blue-light blocking and polarized features.,acetate blue-light blocking polarized eyeglasses,139,3.9
+P034,Acetate Sports Glass Model-34,Sports Glasses,79.86,Premium acetate sports glasses with lightweight and UV400 features.,acetate lightweight UV400 sports glasses,142,4.0
+P035,Acetate Sports Glass Model-35,Sports Glasses,32.51,Premium acetate sports glasses with polarized and anti-glare features.,acetate polarized anti-glare sports glasses,196,4.4
+P036,Stainless Steel Eyeglass Model-36,Eyeglasses,299.4,Premium stainless steel eyeglasses with anti-glare and blue-light blocking features.,stainless steel anti-glare blue-light blocking eyeglasses,36,3.6
+P037,Stainless Steel Reading Glass Model-37,Reading Glasses,288.34,Premium stainless steel reading glasses with anti-glare and UV400 features.,stainless steel anti-glare UV400 reading glasses,127,4.7
+P038,Wood Eyeglass Model-38,Eyeglasses,178.51,Premium wood eyeglasses with blue-light blocking and lightweight features.,wood blue-light blocking lightweight eyeglasses,43,4.1
+P039,Stainless Steel Kids Glass Model-39,Kids Glasses,294.58,Premium stainless steel kids glasses with anti-glare and flexible features.,stainless steel anti-glare flexible kids glasses,135,3.6
+P040,Titanium Kids Glass Model-40,Kids Glasses,130.13,Premium titanium kids glasses with lightweight and UV400 features.,titanium lightweight UV400 kids glasses,125,4.3
+P041,Wood Eyeglass Model-41,Eyeglasses,48.37,Premium wood eyeglasses with anti-glare and blue-light blocking features.,wood anti-glare blue-light blocking eyeglasses,31,4.6
+P042,Titanium Kids Glass Model-42,Kids Glasses,245.65,Premium titanium kids glasses with blue-light blocking and anti-glare features.,titanium blue-light blocking anti-glare kids glasses,46,3.8
+P043,Stainless Steel Reading Glass Model-43,Reading Glasses,167.06,Premium stainless steel reading glasses with UV400 and anti-glare features.,stainless steel UV400 anti-glare reading glasses,114,4.0
+P044,Wood Sports Glass Model-44,Sports Glasses,206.18,Premium wood sports glasses with lightweight and polarized features.,wood lightweight polarized sports glasses,128,4.2
+P045,Wood Sunglass Model-45,Sunglasses,104.85,Premium wood sunglasses with blue-light blocking and UV400 features.,wood blue-light blocking UV400 sunglasses,97,4.5
+P046,Titanium Reading Glass Model-46,Reading Glasses,254.83,Premium titanium reading glasses with flexible and UV400 features.,titanium flexible UV400 reading glasses,194,4.2
+P047,Stainless Steel Sports Glass Model-47,Sports Glasses,119.73,Premium stainless steel sports glasses with UV400 and blue-light blocking features.,stainless steel UV400 blue-light blocking sports glasses,184,3.9
+P048,Wood Sunglass Model-48,Sunglasses,40.04,Premium wood sunglasses with flexible and polarized features.,wood flexible polarized sunglasses,60,3.5
+P049,Stainless Steel Eyeglass Model-49,Eyeglasses,257.79,Premium stainless steel eyeglasses with lightweight and polarized features.,stainless steel lightweight polarized eyeglasses,140,4.6
+P050,Stainless Steel Eyeglass Model-50,Eyeglasses,244.88,Premium stainless steel eyeglasses with polarized and blue-light blocking features.,stainless steel polarized blue-light blocking eyeglasses,113,4.7
+P051,Wood Sports Glass Model-51,Sports Glasses,183.04,Premium wood sports glasses with flexible and lightweight features.,wood flexible lightweight sports glasses,8,3.7
+P052,Wood Eyeglass Model-52,Eyeglasses,78.5,Premium wood eyeglasses with polarized and lightweight features.,wood polarized lightweight eyeglasses,188,4.3
+P053,Titanium Reading Glass Model-53,Reading Glasses,63.21,Premium titanium reading glasses with anti-glare and UV400 features.,titanium anti-glare UV400 reading glasses,114,3.7
+P054,Tr90 Sports Glass Model-54,Sports Glasses,247.53,Premium TR90 sports glasses with polarized and blue-light blocking features.,TR90 polarized blue-light blocking sports glasses,14,4.4
+P055,Titanium Sports Glass Model-55,Sports Glasses,173.33,Premium titanium sports glasses with lightweight and flexible features.,titanium lightweight flexible sports glasses,69,4.9
+P056,Stainless Steel Sports Glass Model-56,Sports Glasses,161.72,Premium stainless steel sports glasses with anti-glare and polarized features.,stainless steel anti-glare polarized sports glasses,2,4.6
+P057,Tr90 Eyeglass Model-57,Eyeglasses,34.91,Premium TR90 eyeglasses with lightweight and blue-light blocking features.,TR90 lightweight blue-light blocking eyeglasses,97,4.6
+P058,Acetate Kids Glass Model-58,Kids Glasses,181.43,Premium acetate kids glasses with anti-glare and lightweight features.,acetate anti-glare lightweight kids glasses,46,3.9
+P059,Wood Sports Glass Model-59,Sports Glasses,224.78,Premium wood sports glasses with UV400 and anti-glare features.,wood UV400 anti-glare sports glasses,73,4.1
+P060,Titanium Kids Glass Model-60,Kids Glasses,202.05,Premium titanium kids glasses with anti-glare and lightweight features.,titanium anti-glare lightweight kids glasses,156,4.1
+P061,Tr90 Sunglass Model-61,Sunglasses,259.06,Premium TR90 sunglasses with anti-glare and polarized features.,TR90 anti-glare polarized sunglasses,73,3.9
+P062,Tr90 Eyeglass Model-62,Eyeglasses,212.32,Premium TR90 eyeglasses with flexible and anti-glare features.,TR90 flexible anti-glare eyeglasses,183,4.3
+P063,Stainless Steel Eyeglass Model-63,Eyeglasses,237.62,Premium stainless steel eyeglasses with flexible and anti-glare features.,stainless steel flexible anti-glare eyeglasses,175,4.1
+P064,Tr90 Kids Glass Model-64,Kids Glasses,73.81,Premium TR90 kids glasses with lightweight and flexible features.,TR90 lightweight flexible kids glasses,47,3.8
+P065,Wood Sunglass Model-65,Sunglasses,271.48,Premium wood sunglasses with anti-glare and lightweight features.,wood anti-glare lightweight sunglasses,54,3.9
+P066,Wood Kids Glass Model-66,Kids Glasses,109.0,Premium wood kids glasses with blue-light blocking and anti-glare features.,wood blue-light blocking anti-glare kids glasses,145,3.6
+P067,Stainless Steel Reading Glass Model-67,Reading Glasses,82.52,Premium stainless steel reading glasses with UV400 and anti-glare features.,stainless steel UV400 anti-glare reading glasses,51,4.3
+P068,Titanium Sunglass Model-68,Sunglasses,232.13,Premium titanium sunglasses with polarized and blue-light blocking features.,titanium polarized blue-light blocking sunglasses,104,4.5
+P069,Acetate Reading Glass Model-69,Reading Glasses,51.16,Premium acetate reading glasses with blue-light blocking and flexible features.,acetate blue-light blocking flexible reading glasses,86,4.2
+P070,Tr90 Reading Glass Model-70,Reading Glasses,98.57,Premium TR90 reading glasses with UV400 and lightweight features.,TR90 UV400 lightweight reading glasses,149,4.7
+P071,Stainless Steel Sunglass Model-71,Sunglasses,214.47,Premium stainless steel sunglasses with flexible and anti-glare features.,stainless steel flexible anti-glare sunglasses,102,4.1
+P072,Wood Kids Glass Model-72,Kids Glasses,35.94,Premium wood kids glasses with anti-glare and flexible features.,wood anti-glare flexible kids glasses,135,4.9
+P073,Titanium Reading Glass Model-73,Reading Glasses,275.55,Premium titanium reading glasses with flexible and polarized features.,titanium flexible polarized reading glasses,131,4.8
+P074,Wood Sports Glass Model-74,Sports Glasses,242.74,Premium wood sports glasses with flexible and UV400 features.,wood flexible UV400 sports glasses,99,4.9
+P075,Titanium Eyeglass Model-75,Eyeglasses,173.51,Premium titanium eyeglasses with UV400 and flexible features.,titanium UV400 flexible eyeglasses,79,4.0
+P076,Acetate Eyeglass Model-76,Eyeglasses,173.72,Premium acetate eyeglasses with UV400 and polarized features.,acetate UV400 polarized eyeglasses,163,3.6
+P077,Acetate Reading Glass Model-77,Reading Glasses,291.4,Premium acetate reading glasses with flexible and lightweight features.,acetate flexible lightweight reading glasses,87,4.5
+P078,Wood Sunglass Model-78,Sunglasses,200.47,Premium wood sunglasses with anti-glare and flexible features.,wood anti-glare flexible sunglasses,26,3.9
+P079,Tr90 Reading Glass Model-79,Reading Glasses,40.91,Premium TR90 reading glasses with anti-glare and flexible features.,TR90 anti-glare flexible reading glasses,57,4.3
+P080,Stainless Steel Eyeglass Model-80,Eyeglasses,94.43,Premium stainless steel eyeglasses with UV400 and polarized features.,stainless steel UV400 polarized eyeglasses,60,3.9
+P081,Titanium Sports Glass Model-81,Sports Glasses,237.52,Premium titanium sports glasses with polarized and lightweight features.,titanium polarized lightweight sports glasses,107,4.9
+P082,Titanium Reading Glass Model-82,Reading Glasses,184.74,Premium titanium reading glasses with flexible and lightweight features.,titanium flexible lightweight reading glasses,85,3.7
+P083,Acetate Kids Glass Model-83,Kids Glasses,49.17,Premium acetate kids glasses with lightweight and polarized features.,acetate lightweight polarized kids glasses,91,3.9
+P084,Acetate Reading Glass Model-84,Reading Glasses,256.01,Premium acetate reading glasses with anti-glare and flexible features.,acetate anti-glare flexible reading glasses,200,4.4
+P085,Stainless Steel Kids Glass Model-85,Kids Glasses,260.81,Premium stainless steel kids glasses with lightweight and blue-light blocking features.,stainless steel lightweight blue-light blocking kids glasses,185,4.9
+P086,Stainless Steel Eyeglass Model-86,Eyeglasses,249.83,Premium stainless steel eyeglasses with flexible and blue-light blocking features.,stainless steel flexible blue-light blocking eyeglasses,62,4.1
+P087,Stainless Steel Sunglass Model-87,Sunglasses,49.44,Premium stainless steel sunglasses with anti-glare and lightweight features.,stainless steel anti-glare lightweight sunglasses,119,4.3
+P088,Titanium Kids Glass Model-88,Kids Glasses,203.05,Premium titanium kids glasses with flexible and polarized features.,titanium flexible polarized kids glasses,29,4.2
+P089,Tr90 Kids Glass Model-89,Kids Glasses,99.73,Premium TR90 kids glasses with flexible and UV400 features.,TR90 flexible UV400 kids glasses,116,5.0
+P090,Acetate Sunglass Model-90,Sunglasses,88.99,Premium acetate sunglasses with flexible and anti-glare features.,acetate flexible anti-glare sunglasses,146,4.7
+P091,Tr90 Sunglass Model-91,Sunglasses,186.45,Premium TR90 sunglasses with lightweight and UV400 features.,TR90 lightweight UV400 sunglasses,189,4.4
+P092,Stainless Steel Kids Glass Model-92,Kids Glasses,180.9,Premium stainless steel kids glasses with anti-glare and polarized features.,stainless steel anti-glare polarized kids glasses,126,4.6
+P093,Tr90 Sports Glass Model-93,Sports Glasses,261.44,Premium TR90 sports glasses with blue-light blocking and anti-glare features.,TR90 blue-light blocking anti-glare sports glasses,114,4.9
+P094,Stainless Steel Eyeglass Model-94,Eyeglasses,201.66,Premium stainless steel eyeglasses with flexible and polarized features.,stainless steel flexible polarized eyeglasses,24,4.0
+P095,Stainless Steel Eyeglass Model-95,Eyeglasses,41.23,Premium stainless steel eyeglasses with blue-light blocking and lightweight features.,stainless steel blue-light blocking lightweight eyeglasses,73,3.9
+P096,Wood Reading Glass Model-96,Reading Glasses,218.3,Premium wood reading glasses with polarized and blue-light blocking features.,wood polarized blue-light blocking reading glasses,97,5.0
+P097,Stainless Steel Sports Glass Model-97,Sports Glasses,190.57,Premium stainless steel sports glasses with UV400 and anti-glare features.,stainless steel UV400 anti-glare sports glasses,124,5.0
+P098,Wood Sunglass Model-98,Sunglasses,130.1,Premium wood sunglasses with anti-glare and flexible features.,wood anti-glare flexible sunglasses,86,4.8
+P099,Acetate Reading Glass Model-99,Reading Glasses,219.23,Premium acetate reading glasses with polarized and UV400 features.,acetate polarized UV400 reading glasses,109,3.7
+P100,Tr90 Sunglass Model-100,Sunglasses,53.49,Premium TR90 sunglasses with polarized and flexible features.,TR90 polarized flexible sunglasses,130,4.2
